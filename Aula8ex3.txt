@@ -1,0 +1,30 @@
+#include <stdio.h>
+
+
+int potencia(int base, int expoente) {
+    
+    if (expoente == 0) {
+        return 1;
+    } else {
+       
+        return base * potencia(base, expoente - 1);
+    }
+}
+
+int main() {
+    int x;
+    int y;
+    int resultado;
+
+    printf("digite o numero base: ");
+    scanf("%d", &x);
+
+    printf("digite a potencia do numero: ");
+    scanf("%d", &y);
+    
+    resultado = potencia(x, y);
+
+    printf("%d" ,resultado); 
+
+    return 0;
+}

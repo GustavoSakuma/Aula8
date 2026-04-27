@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int somar(int n) {
+    
+    if (n <= 1) {
+        return 1;
+    } else {
+        return n + somar(n - 1);
+    }
+}
+
+int main() {
+    
+    int numero;
+    int resultado;
+    
+    printf("insira o numero desejado: ");
+    scanf ("%d", &numero);
+    
+    resultado = somar(numero);
+   
+    printf("%d", resultado);
+   
+    return 0;
+}
